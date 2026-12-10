@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T06:08:02+09:00",
+  "updated_at": "2026-12-11T06:17:43+09:00",
   "cine21": {
     "version": "2026.12.07",
     "filename": "cine21_rate_build.db",
@@ -10,11 +10,11 @@
     "content_sha256": "69a16b5966de08051fc8d96bed68ec796d3ab506a167389258f470d6ad790618"
   },
   "watcha": {
-    "version": "2026.12.09",
+    "version": "2026.12.11",
     "filename": "watcha_rate_build.db",
-    "url": "https://github.com/kmfly/PKM-Ratings/releases/download/watcha-v2026.12.09/watcha_rate_build.db",
-    "sha256": "e7317e36c5a1e6f7d868ffad05ba6ac27d6328eab5f5fb8d0c49e7e0974caf5a",
-    "size": 10854400
+    "url": "https://github.com/kmfly/PKM-Ratings/releases/download/watcha-v2026.12.11/watcha_rate_build.db",
+    "sha256": "818d9391902d9c51b4bf859d22fc113b8c98a1fe27bb3cbcaa2a08ab4b7ffb01",
+    "size": 11366400
   },
   "actors": {
     "version": "20260928-110911",
