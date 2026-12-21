@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T05:53:44+09:00",
+  "updated_at": "2026-12-21T09:41:03+09:00",
   "cine21": {
-    "version": "2026.12.07",
+    "version": "2026.12.21",
     "filename": "cine21_rate_build.db",
-    "url": "https://github.com/kmfly/PKM-Ratings/releases/download/cine21-v2026.12.07/cine21_rate_build.db",
-    "sha256": "319916650c010b26b18875c2617b60de2860ff868ff07067438ff06216dd03f7",
-    "size": 26046464,
-    "content_sha256": "69a16b5966de08051fc8d96bed68ec796d3ab506a167389258f470d6ad790618"
+    "url": "https://github.com/kmfly/PKM-Ratings/releases/download/cine21-v2026.12.21/cine21_rate_build.db",
+    "sha256": "36d19b10816a38a12cf25ad8a25f145dd827351b5de5f0e0a09c4bb98ea7a4fc",
+    "size": 25006080,
+    "content_sha256": "fc8224f46b7474b59a5989922b0d75c33cf7a8cb4a77cc82f8ecb3537d2afc30",
+    "movies": 24464
   },
   "watcha": {
     "version": "2026.12.13",
