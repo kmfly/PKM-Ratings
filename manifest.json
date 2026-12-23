@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T06:36:25+09:00",
+  "updated_at": "2026-12-24T06:29:59+09:00",
   "cine21": {
     "version": "2026.12.21",
     "filename": "cine21_rate_build.db",
@@ -11,13 +11,13 @@
     "movies": 24464
   },
   "watcha": {
-    "version": "2026.12.23",
+    "version": "2026.12.24",
     "filename": "watcha_rate_build.db",
-    "url": "https://github.com/kmfly/PKM-Ratings/releases/download/watcha-v2026.12.23/watcha_rate_build.db",
-    "sha256": "d92af406a9a33ac5ded54f9a5dfbe27697cb100a5919a579e9be893e2c5dec78",
-    "size": 10702848,
-    "content_sha256": "7ed7604eb363a60489b34053b8a683fe99356771c21c16c40859569d791aceef",
-    "matched": 31259
+    "url": "https://github.com/kmfly/PKM-Ratings/releases/download/watcha-v2026.12.24/watcha_rate_build.db",
+    "sha256": "37fd01ee2c1523802928b7de1984345be822b4ee542880ef8a54cd7be6570b1c",
+    "size": 10878976,
+    "content_sha256": "fca13a8dab08abf9e79fb2708b77e22bf75629f2e96e688e76e59945300db4f1",
+    "matched": 31845
   },
   "actors": {
     "version": "20260928-110911",
